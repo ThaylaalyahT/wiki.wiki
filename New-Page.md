@@ -37,10 +37,10 @@ Estas disciplinas pretende introduzir os conceitos e tecnologias de programaçã
 Saber compilar 
 
 
-``` #include<stdio.h>
+```#include<stdio.h>
 int main(){
       printf("ola mundo"); return 1; 
-} ```
+}```
 
 # LEEE
 
